@@ -24,3 +24,18 @@ Load the data into Azure Data Lake Storage (ADLS) using Azure Data Factory (ADF)
 Use Azure Databricks to clean and transform the data.
 Organize the data into Bronze, Silver, and Gold layers for raw, cleansed, and aggregated data respectively.
 
+<h4> 3. Data Loading and Reporting:</h4>
+Load the transformed data into Azure Synapse Analytics.
+Build a Power BI dashboard to visualize the data, allowing stakeholders to explore sales and demographic insights.
+
+<h4>4. Automation:</h4>
+Schedule the pipeline to run daily, ensuring that the data and reports are always up-to-date.
+
+# Tech Stack
+Azure Data Factory (ADF): For orchestrating data movement and transformation.
+Azure Data Lake Storage (ADLS): For storing raw and processed data.
+Azure Databricks: For data transformation and processing.
+Azure Synapse Analytics: For data warehousing and SQL-based analytics.
+Power BI: For data visualization and reporting.
+Azure Key Vault: For securely managing credentials and secrets.
+SQL Server (On-Premises): Source of customer and sales data.
