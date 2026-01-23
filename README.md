@@ -32,10 +32,12 @@ Build a Power BI dashboard to visualize the data, allowing stakeholders to explo
 Schedule the pipeline to run daily, ensuring that the data and reports are always up-to-date.
 
 # Tech Stack
-Azure Data Factory (ADF): For orchestrating data movement and transformation.
-Azure Data Lake Storage (ADLS): For storing raw and processed data.
-Azure Databricks: For data transformation and processing.
-Azure Synapse Analytics: For data warehousing and SQL-based analytics.
-Power BI: For data visualization and reporting.
-Azure Key Vault: For securely managing credentials and secrets.
-SQL Server (On-Premises): Source of customer and sales data.
+<ul>
+  <li>Azure Data Factory (ADF): For orchestrating data movement and transformation.</li>
+  <li>Azure Data Lake Storage (ADLS): For storing raw and processed data.</li>
+  <li>Azure Databricks: For data transformation and processing.</li>
+  <li>Azure Synapse Analytics: For data warehousing and SQL-based analytics.</li>
+  <li>Power BI: For data visualization and reporting.</li>
+  <li>Azure Key Vault: For securely managing credentials and secrets.</li>
+  <li>SQL Server (On-Premises): Source of customer and sales data.</li>
+</ul>
